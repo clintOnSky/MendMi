@@ -36,6 +36,7 @@ fi
 (cd build/dex && zip -q ../base.apk classes*.dex)
 "$BT/zipalign" -f 4 build/base.apk build/aligned.apk
 # Back up .private: without this key, updates can't be installed over an existing copy.
+mkdir -p .private && chmod 700 .private
 [ -f .private/pass ] || (umask 077; openssl rand -hex 24 > .private/pass)
 [ -f .private/signing.jks ] || keytool -genkeypair -keystore .private/signing.jks -storepass:file .private/pass -alias key -keyalg RSA -keysize 4096 -validity 10000 -dname CN=MendMi 2>/dev/null
 "$BT/apksigner" sign --ks .private/signing.jks --ks-pass file:.private/pass --out build/MendMi.apk build/aligned.apk
