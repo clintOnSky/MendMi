@@ -58,6 +58,16 @@ So far it has only been tested on a POCO X6 5G (Android 16, HyperOS 3) with EDIF
 
 You need a Mac with Android Studio, Android build tools 37.0.0 and platform 37.0. Then run `./build.sh`. It signs the app with a new key of its own, so uninstall the downloaded version before installing yours.
 
+## Help improve it
+
+MendMi is open source, and help is welcome. Start with the [contributing guide](CONTRIBUTING.md).
+
+## Licence
+
+MendMi is free software under the [GNU General Public License, version 3](LICENSE). You can use, change and share it. If you release your own version, you must share its code under the same licence.
+
+Copyright © 2026 clintOnSky. It comes with no warranty.
+
 The files in `libs/` and the icons inside the app are from Google and JetBrains, under the [Apache License 2.0](licenses/APACHE-2.0.txt).
 
 MendMi is an independent app. It is not made by, or connected to, Xiaomi or WhatsApp.
