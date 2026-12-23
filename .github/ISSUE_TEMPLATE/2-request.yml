@@ -1,0 +1,32 @@
+name: Ask for a new fix
+description: Another annoying problem on your Xiaomi, Redmi or POCO phone
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please search first, and add a 👍 to a request that's already there. Not everything can be fixed by an app, but you'll get an answer either way."
+  - type: input
+    id: phone
+    attributes:
+      label: "Phone model"
+      placeholder: "Redmi Note 13"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "HyperOS or MIUI version"
+      description: "Settings > About phone"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What goes wrong?"
+      description: "When does it happen, and how often?"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What have you already tried?"

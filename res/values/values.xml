@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MendMi</string>
+    <color name="icon_bg">#00A67E</color>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/system_surface_light</item>
+    </style>
+</resources>

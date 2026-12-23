@@ -1,0 +1,39 @@
+name: MendMi isn't working
+description: Something in the app doesn't do what it should
+labels: ["problem"]
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: "Phone model"
+      placeholder: "POCO X6 5G"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "HyperOS or MIUI version"
+      description: "Settings > About phone"
+      placeholder: "OS3.0.303"
+    validations:
+      required: true
+  - type: input
+    id: earbuds
+    attributes:
+      label: "Earbuds or watch"
+      placeholder: "EDIFIER X5 Pro"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "What did you do, what did you expect, and what happened instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "Troubleshooting log"
+      description: "In MendMi: Answer app calls > Copy troubleshooting log. It has app names and times, but no caller names or numbers. This page is public."
+      render: "text"

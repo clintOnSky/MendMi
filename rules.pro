@@ -1,0 +1,3 @@
+-dontwarn **
+-keepattributes SourceFile,LineNumberTable
+-dontobfuscate
